@@ -1,0 +1,61 @@
+# =========================================================================
+# FLUTTER, DART, & PUB RELATED (Crucial for slow internet)
+# =========================================================================
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.flutter-plugins
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# =========================================================================
+# MOBILE OS ARTIFACTS & HEAVY BUILD OUTPUTS
+# =========================================================================
+# Android Studio & Gradle builds
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/local.properties
+
+# iOS pods and architecture caches
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/DerivedData/
+.bundle/
+
+# =========================================================================
+# EMBEDDED MODEL FILES & LARGE MEDIA (Bandwidth Savers)
+# =========================================================================
+# If you are testing local .tflite, .onnx, or heavy data images, 
+# keep them out of your Git repository history entirely.
+*.tflite
+*.onnx
+*.pb
+/assets/large_datasets/
+
+# =========================================================================
+# MISCELLANEOUS & IDE RELATED
+# =========================================================================
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
